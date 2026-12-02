@@ -1,0 +1,4 @@
+Alex Lee
+ML Engineer, 3 years of experience
+Skills: python, PyTorch, scikit-learn, Docker
+Deployed recommendation models serving 50k users.

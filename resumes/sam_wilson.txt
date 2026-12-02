@@ -1,0 +1,4 @@
+Sam Wilson
+DevOps Engineer, 6 years of experience
+Skills: Kubernetes, Terraform, Bash, Azure
+Automated deployments for 30 services.
