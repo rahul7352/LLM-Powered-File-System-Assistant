@@ -1,0 +1,4 @@
+John Doe
+Data Engineer, 5 years of experience
+Skills: Python, SQL, Airflow, AWS
+Built ETL pipelines in Python processing 2M rows daily.
